@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "targets": [
+    {
+      "id": "discord",
+      "group": "games",
+      "name": { "ru": "Кэш Discord", "uk": "Кеш Discord", "en": "Discord cache" },
+      "hint": { "ru": "закройте Discord перед очисткой. Пересоздаётся сам", "uk": "закрийте Discord перед очищенням. Створюється знову сам", "en": "close Discord first. It is recreated automatically" },
+      "paths": ["%APPDATA%\\discord\\Cache", "%APPDATA%\\discord\\Code Cache", "%APPDATA%\\discord\\GPUCache"]
+    },
+    {
+      "id": "vscode",
+      "group": "dev",
+      "name": { "ru": "Кэш Visual Studio Code", "uk": "Кеш Visual Studio Code", "en": "Visual Studio Code cache" },
+      "hint": { "ru": "закройте VS Code перед очисткой. Пересоздаётся сам", "uk": "закрийте VS Code перед очищенням. Створюється знову сам", "en": "close VS Code first. It is recreated automatically" },
+      "paths": ["%APPDATA%\\Code\\Cache", "%APPDATA%\\Code\\CachedData", "%APPDATA%\\Code\\Code Cache", "%APPDATA%\\Code\\GPUCache"]
+    },
+    {
+      "id": "jetbrains",
+      "group": "dev",
+      "name": { "ru": "Кэш IDE JetBrains", "uk": "Кеш IDE JetBrains", "en": "JetBrains IDE caches" },
+      "hint": { "ru": "закройте IDE. Следующее открытие проекта будет долгим: индекс строится заново", "uk": "закрийте IDE. Наступне відкриття проєкту буде довгим: індекс будується знову", "en": "close the IDE. The next project open is slow while the index is rebuilt" },
+      "paths": ["%LOCALAPPDATA%\\JetBrains\\*\\caches"]
+    }
+  ]
+}
